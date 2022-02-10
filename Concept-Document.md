@@ -12,11 +12,11 @@
 
 # 1. Game Overview
 
-**Title:** Mole Disposal
-**Platform:** PC
-**Genre:** Puzzle
-**Rating:** ESRB; E for Everyone
-**Target:** Casual gamers of all ages
+- **Title:** Mole Disposal
+- **Platform:** PC
+- **Genre:** Puzzle
+- **Rating:** ESRB; E for Everyone
+- **Target:** Casual gamers of all ages
 
 ## High Concept
 
