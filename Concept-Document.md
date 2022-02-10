@@ -1,6 +1,6 @@
 # Table of Contents
 
-1. [Game Overview](#game-overview)
+1. [Game Overview](#1-game-overview)
 - High Concept
 2. Game Features
 - Unique Distinguishing Points
