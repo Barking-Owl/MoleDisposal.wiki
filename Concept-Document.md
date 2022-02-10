@@ -1,5 +1,3 @@
-Concept Document - Mole Disposal, 
-
 # Table of Contents
 
 1. [Game Overview](#1-game-overview)
