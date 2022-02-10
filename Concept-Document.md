@@ -1,14 +1,14 @@
 # Table of Contents
 
 1. [Game Overview](#1-game-overview)
-- High Concept
+   - High Concept
 2. [Game Features](#2-game-features)
-- Unique Distinguishing Points
-- Other Features
+   - Unique Distinguishing Points
+   - Other Features
 3. [Game Objectives](#3-game-objectives)
 4. [Game Premise](#4-game-premise)
-- Setting
-- Player's Role
+   - Setting
+   - Player's Role
 
 # 1. Game Overview
 
