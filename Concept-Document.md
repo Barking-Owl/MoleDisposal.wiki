@@ -20,9 +20,9 @@
 
 ## High Concept
 
-Mole Disposal is a memory and time based puzzle game in which the player must guide a player character to whack moles out of her dwelling. However, for the moles to go away, they have to not only be whacked in a certain order, demonstrated by their gesture, but also that they be whacked in time with her hammer, "Mickey", before they can get away. As time progresses, the sequence will get more elaborate, and 
+Mole Disposal is a memory and time based puzzle game in which the player must guide a player character to whack moles out of her dwelling. However, for the moles to go away, they have to not only be whacked in a certain order, demonstrated by their gesture, but also that they be whacked in time with her hammer, "Mickey", before they can get away. As time progresses, the sequence will get more elaborate, and the time limit yet shorter, forcing the player to solve the sequence faster.
 
-*Can Vivian and her trusty hammer Mickey swat out the diggers and teach them a lesson in humility? Find out in this simple yet challenging puzzle game.*
+*Can Vivian and her trusty hammer Mickey swat out the diggers and teach them a lesson in humility? Guide her in this simple yet challenging puzzle game.*
 
 # 2. Game Features
 
@@ -46,4 +46,4 @@ Unfortunately for her - Penrose is right.
 The setting is comprised primarily of Vivian's still well-lit mansion, and it takes place at night nonetheless. The aesthetic and location is loosely based off Victorian England.
 
 ## Player's Role
-The player plays as Vivian, who wields a hammer with which to whack moles with.
+The player plays as Vivian, who wields a hammer with which to whack moles with and to solve Penrose's elaborate riddles.
