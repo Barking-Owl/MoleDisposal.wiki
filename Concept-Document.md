@@ -36,14 +36,14 @@ Mole Disposal is a memory and time based puzzle game in which the player must gu
 - Player must also consider travel time to each of the moles as well as animations
 
 # 3. Game Objectives
-As the player, you whack moles and kick them out of Vivian's mansion. However, you have to do it in a specific order demonstrated at the beginning of each level as well as also racing against the clock. The sequence gets more elaborate as the player gets better, with the time limit also lowering.
+As the player, you whack moles and kick them out of Vivian's mansion. However, you have to do it in a specific order demonstrated at the beginning of each level as well as also racing against the clock. The sequence gets more elaborate (longer) as the player gets better, with the time limit also lowering.
 
 # 4. Game Synopsis
 Ever since someone named Penrose has been sending Vivian notes and her brother Ben being away to a ball and to see the rest of the country, her mansion has been plagued with this Penrose's tricks. The newest one is sending strangely colored and rather large moles to mess with the structure of her house, but according to Penrose, she has to do it in a certain way. 
 
 Unfortunately for her - Penrose is right.
 ## Setting
-The setting is comprised primarily of Vivian's still well-lit mansion, and it takes place at night nonetheless. The aesthetic and location is loosely based off Victorian England.
+The setting is comprised primarily of a room in Vivian's still well-lit mansion, but it takes place at night nonetheless. The aesthetic and location is rather old-fashioned.
 
 ## Player's Role
 The player plays as Vivian, who wields a hammer with which to whack moles with and to solve Penrose's elaborate riddles.
