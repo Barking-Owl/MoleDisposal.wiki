@@ -1,1 +1,1 @@
-Welcome to the MoleFlame wiki!
+Welcome to the Mole Disposal wiki!
