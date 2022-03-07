@@ -20,7 +20,7 @@
 
 ## High Concept
 
-Mole Disposal is a memory and time based puzzle game in which the player must guide a player character to whack moles out of her dwelling. However, for the moles to go away, they have to not only be whacked in a certain order, demonstrated by their gesture, but also that they be whacked in time with her hammer, "Mickey", before they can get away. As time progresses, the sequence will get more elaborate, and the time limit yet shorter, forcing the player to solve the sequence faster.
+Mole Disposal is a memory and time based puzzle game in which the player must guide a player character to whack moles out of her dwelling. However, for the moles to go away, they have to not only be whacked in a certain order, demonstrated by their gesture, but also that they be whacked in time with her hammer, "Mickey", before they can get away. As time progresses, the sequence will get longer, forcing the player to solve the sequence faster.
 
 *Can Vivian and her trusty hammer Mickey swat out the diggers and teach them a lesson in humility? Guide her in this simple yet challenging puzzle game.*
 
@@ -29,14 +29,14 @@ Mole Disposal is a memory and time based puzzle game in which the player must gu
 ## Unique Distinguishing Points
 - Unique art-style
 - Story to go with the gameplay
-- Timed and difficulty that grows as the player gets better
+- Difficulty that grows as the player gets better
 
 ## Other Features
 - Top down gameplay
 - Player must also consider travel time to each of the moles as well as animations
 
 # 3. Game Objectives
-As the player, you whack moles and kick them out of Vivian's mansion. However, you have to do it in a specific order demonstrated at the beginning of each level as well as also racing against the clock. The sequence gets more elaborate (longer) as the player gets better, with the time limit also lowering.
+As the player, you whack moles and kick them out of Vivian's mansion. However, you have to do it in a specific order demonstrated at the beginning of each level as well as also racing against the clock. The sequence gets more elaborate (longer) as the player progresses
 
 # 4. Game Synopsis
 Ever since someone named Penrose has been sending Vivian notes and her brother Ben being away to a ball and to see the rest of the country, her mansion has been plagued with this Penrose's tricks. The newest one is sending strangely colored and rather large moles (Note: they are not literally moles, more robots that vaguely resemble them) to mess with the structure of her house, but according to Penrose, she has to do it in a certain way. 
